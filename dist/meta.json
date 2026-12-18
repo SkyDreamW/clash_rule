@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17 02:06:00 UTC",
+  "generated_at": "2026-12-18 01:17:00 UTC",
   "source": "https://github.com/GMOogway/shadowrocket-rules",
   "files": {
     "sr_direct": {
-      "rules": 108557,
+      "rules": 108646,
       "dropped": {
         "URL-REGEX": 7
       },
@@ -18,7 +18,7 @@
       "source": "sr_proxy_list.module"
     },
     "sr_reject": {
-      "rules": 215333,
+      "rules": 215725,
       "dropped": {},
       "source": "sr_reject_list.module"
     }
